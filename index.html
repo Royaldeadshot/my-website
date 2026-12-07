@@ -2,600 +2,526 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Ayush Pal — Web Developer Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush Pal — Full-Stack Developer &amp; Embedded Systems Engineer</title>
 
   <!-- Primary SEO Meta Tags -->
-  <meta name="description" content="Portfolio of Ayush Pal, a Full-Stack Web Developer specialized in building premium, responsive websites and interactive applications using React, JavaScript, and Firebase." />
-  <meta name="keywords" content="Ayush Pal, Web Developer, Full-Stack Developer, Frontend Developer, React Developer, Software Engineer, Portfolio, Hotel Vijay Grand Website, Firebase, JavaScript" />
+  <meta name="description" content="Portfolio of Ayush Pal — Full-Stack Web Developer and Embedded IoT Engineer building React &amp; Firebase SaaS platforms, Stripe-powered web apps, custom ESP32 firmware, KiCad PCBs, and 3D-printed hardware." />
+  <meta name="keywords" content="Ayush Pal, Full-Stack Developer, React Developer, TypeScript, Firebase, ESP32, IoT Engineer, KiCad PCB, FitnessBox, Biometric Door Lock, Saffron and Hearth, Portfolio" />
   <meta name="author" content="Ayush Pal" />
   <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#07080a" />
 
-  <!-- Open Graph / Facebook / LinkedIn -->
+  <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://github.com/Royaldeadshot" />
-  <meta property="og:title" content="Ayush Pal — Web Developer Portfolio" />
-  <meta property="og:description" content="Explore the portfolio of Ayush Pal, featuring full-stack projects, responsive web design, and modern front-end craftsmanship." />
-  <meta property="og:image" content="https://cdn.hackclub.com/019e54be-d9ea-7acc-97a4-3f94b0b83697/screenshot.png" />
+  <meta property="og:url" content="https://github.com/Royaldeadshot/my-website" />
+  <meta property="og:title" content="Ayush Pal — Full-Stack Developer &amp; Embedded Systems Engineer" />
+  <meta property="og:description" content="Explore Ayush Pal's full-stack SaaS platforms, hospitality &amp; healthcare apps, and ESP32/KiCad hardware builds." />
+  <meta property="og:image" content="assets/fitnessbox-hero.jpg" />
 
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="https://github.com/Royaldeadshot" />
-  <meta property="twitter:title" content="Ayush Pal — Web Developer Portfolio" />
-  <meta property="twitter:description" content="Explore the portfolio of Ayush Pal, featuring full-stack projects, responsive web design, and modern front-end craftsmanship." />
-  <meta property="twitter:image" content="https://cdn.hackclub.com/019e54be-d9ea-7acc-97a4-3f94b0b83697/screenshot.png" />
+  <meta property="twitter:title" content="Ayush Pal — Full-Stack Developer &amp; Embedded Systems Engineer" />
+  <meta property="twitter:description" content="Explore Ayush Pal's full-stack SaaS platforms, hospitality &amp; healthcare apps, and ESP32/KiCad hardware builds." />
+  <meta property="twitter:image" content="assets/fitnessbox-hero.jpg" />
 
-  <!-- JSON-LD Structured Schema Markup -->
+  <!-- Crisp SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307080a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2322d3ee' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%2322d3ee'%3EAP%3C/text%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tabler Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Schema Markup -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Ayush Pal",
-    "jobTitle": "Full-Stack Web Developer",
+    "jobTitle": "Full-Stack Web Developer & Embedded Systems Engineer",
     "url": "https://github.com/Royaldeadshot",
+    "email": "mailto:royaldeadshotgamer@gmail.com",
     "sameAs": [
       "https://github.com/Royaldeadshot",
-      "https://linkedin.com/in/yourname"
+      "https://youtu.be/H55YamFqnyw"
     ],
     "knowsAbout": [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
       "React",
-      "Node.js",
+      "TypeScript",
+      "JavaScript",
       "Firebase",
-      "Responsive UI Design"
+      "Tailwind CSS",
+      "TanStack Start",
+      "Vercel Serverless Functions",
+      "Stripe API",
+      "ESP32 C++",
+      "KiCad PCB Design",
+      "Fusion 360 CAD"
     ]
   }
   </script>
-
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css"/>
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:      #0d1117;
-      --bg2:     #161b22;
-      --bg3:     #21262d;
-      --accent:  #00e5ff;
-      --accent2: #7c3aed;
-      --text:    #e6edf3;
-      --muted:   #8b949e;
-      --border:  #30363d;
-      --font-mono: 'Courier New', monospace;
-      --font-sans: system-ui, sans-serif;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-sans);
-      min-height: 100vh;
-      font-size: 16px;
-      line-height: 1.6;
-    }
-
-    /* NAV */
-    nav {
-      background: var(--bg2);
-      border-bottom: 1px solid var(--border);
-      padding: 0 2rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 60px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-
-    .nav-logo {
-      font-family: var(--font-mono);
-      color: var(--accent);
-      font-size: 16px;
-      font-weight: 500;
-      letter-spacing: 0.5px;
-      text-decoration: none;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 24px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 15px;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--accent); }
-
-    /* HERO */
-    .hero {
-      padding: 5rem 2rem 4rem;
-      border-bottom: 1px solid var(--border);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-grid {
-      position: absolute; inset: 0;
-      background-image:
-        linear-gradient(var(--border) 1px, transparent 1px),
-        linear-gradient(90deg, var(--border) 1px, transparent 1px);
-      background-size: 40px 40px;
-      opacity: 0.3;
-    }
-
-    .hero-content { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
-
-    .terminal-tag {
-      font-family: var(--font-mono);
-      font-size: 13px;
-      color: var(--accent);
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .blink {
-      display: inline-block;
-      width: 8px; height: 8px;
-      border-radius: 50%;
-      background: var(--accent);
-      animation: blink 1.2s step-end infinite;
-    }
-
-    @keyframes blink { 50% { opacity: 0; } }
-
-    .hero h1 {
-      font-size: clamp(32px, 6vw, 48px);
-      font-weight: 500;
-      color: var(--text);
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
-
-    .hero h1 .name {
-      color: var(--accent);
-      font-family: var(--font-mono);
-    }
-
-    .hero-subtitle {
-      font-size: 17px;
-      color: var(--muted);
-      margin-bottom: 1.5rem;
-      line-height: 1.7;
-    }
-
-    .hero-badges {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 1.75rem;
-    }
-
-    .badge {
-      font-size: 13px;
-      padding: 4px 12px;
-      border-radius: 20px;
-      border: 1px solid;
-      font-family: var(--font-mono);
-    }
-
-    .badge-cyan   { color: #00e5ff; border-color: #00e5ff44; background: #00e5ff0f; }
-    .badge-purple { color: #c084fc; border-color: #c084fc44; background: #c084fc0f; }
-    .badge-green  { color: #4ade80; border-color: #4ade8044; background: #4ade800f; }
-    .badge-amber  { color: #fbbf24; border-color: #fbbf2444; background: #fbbf240f; }
-
-    .hero-btns { display: flex; gap: 10px; flex-wrap: wrap; }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #0d1117;
-      border: none;
-      padding: 10px 22px;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      display: flex; align-items: center; gap: 7px;
-      text-decoration: none;
-      transition: opacity 0.2s;
-    }
-    .btn-primary:hover { opacity: 0.85; }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--text);
-      border: 1px solid var(--border);
-      padding: 10px 22px;
-      border-radius: 6px;
-      font-size: 14px;
-      cursor: pointer;
-      display: flex; align-items: center; gap: 7px;
-      text-decoration: none;
-      transition: border-color 0.2s, color 0.2s;
-    }
-    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); }
-
-    /* SECTIONS */
-    section {
-      padding: 3rem 2rem;
-      border-bottom: 1px solid var(--border);
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    .section-header {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 2rem;
-    }
-
-    .section-header h2 {
-      font-size: 22px;
-      font-weight: 500;
-      color: var(--text);
-      white-space: nowrap;
-    }
-
-    .section-header .line {
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-
-    .section-tag {
-      font-family: var(--font-mono);
-      font-size: 13px;
-      color: var(--accent);
-      background: #00e5ff0f;
-      border: 1px solid #00e5ff33;
-      padding: 2px 9px;
-      border-radius: 4px;
-    }
-
-    /* ABOUT */
-    .about-text {
-      font-size: 17px;
-      color: var(--muted);
-      line-height: 1.85;
-      max-width: 620px;
-    }
-
-    .about-text strong { color: var(--accent); font-weight: 500; }
-
-    /* SKILLS */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-      gap: 12px;
-    }
-
-    .skill-card {
-      background: var(--bg2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      transition: border-color 0.2s;
-    }
-    .skill-card:hover { border-color: var(--accent); }
-
-    .skill-icon { font-size: 20px; color: var(--accent); }
-    .skill-name { font-size: 15px; color: var(--text); font-weight: 500; }
-    .skill-bar-bg { height: 3px; background: var(--border); border-radius: 3px; }
-    .skill-bar { height: 3px; border-radius: 3px; background: var(--accent); transition: width 1s ease; }
-
-    /* PROJECTS */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-    }
-
-    .project-card {
-      background: var(--bg2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 1.25rem;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-    .project-card:hover {
-      border-color: var(--accent2);
-      transform: translateY(-3px);
-    }
-
-    .project-header { display: flex; justify-content: space-between; align-items: flex-start; }
-
-    .project-icon {
-      width: 38px; height: 38px;
-      background: var(--bg3);
-      border-radius: 8px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 20px;
-      color: var(--accent);
-    }
-
-    .project-status {
-      font-size: 10px;
-      padding: 3px 8px;
-      border-radius: 10px;
-      font-family: var(--font-mono);
-    }
-    .status-done { background: #4ade8011; color: #4ade80; border: 1px solid #4ade8033; }
-    .status-wip  { background: #fbbf2411; color: #fbbf24; border: 1px solid #fbbf2433; }
-
-    .project-title { font-size: 16px; font-weight: 500; color: var(--text); }
-    .project-desc  { font-size: 14px; color: var(--muted); line-height: 1.65; flex: 1; }
-
-    .project-tags { display: flex; gap: 6px; flex-wrap: wrap; }
-    .project-tag {
-      font-size: 11px;
-      padding: 2px 8px;
-      border-radius: 4px;
-      background: var(--bg3);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      font-family: var(--font-mono);
-    }
-
-    .project-link {
-      display: flex;
-      align-items: center;
-      gap: 5px;
-      font-size: 14px;
-      color: var(--accent);
-      text-decoration: none;
-      margin-top: auto;
-      transition: opacity 0.2s;
-    }
-    .project-link:hover { opacity: 0.7; }
-
-    /* CONTACT */
-    .contact-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .contact-card {
-      background: var(--bg2);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 14px 20px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 15px;
-      color: var(--muted);
-      cursor: pointer;
-      text-decoration: none;
-      transition: border-color 0.2s, color 0.2s;
-    }
-    .contact-card:hover { border-color: var(--accent); color: var(--text); }
-    .contact-card i { font-size: 18px; color: var(--accent); }
-
-    /* FOOTER */
-    footer {
-      text-align: center;
-      font-size: 13px;
-      color: var(--muted);
-      font-family: var(--font-mono);
-      padding: 2rem;
-      border-top: 1px solid var(--border);
-    }
-    footer span { color: var(--accent); }
-
-    /* RESPONSIVE */
-    @media (max-width: 600px) {
-      nav { padding: 0 1rem; }
-      .nav-links { gap: 14px; }
-      .hero { padding: 3rem 1rem 2.5rem; }
-      section { padding: 2rem 1rem; }
-    }
-  </style>
 </head>
 <body>
+  <!-- Ambient Architectural Grid & Glow -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+  </div>
 
-  <nav>
-    <a class="nav-logo" href="#">&gt;_ Ayush_Pal.sh</a>
-    <ul class="nav-links">
-      <li><a href="#about">about</a></li>
-      <li><a href="#skills">skills</a></li>
-      <li><a href="#projects">projects</a></li>
-      <li><a href="#contact">contact</a></li>
-    </ul>
-  </nav>
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Ayush Pal Home">
+        <span class="brand-mark">AP</span>
+        <span class="brand-text">ayush<span class="brand-accent">.dev</span></span>
+      </a>
 
-  <!-- HERO -->
-  <div class="hero">
-    <div class="hero-grid"></div>
-    <div class="hero-content">
-      <div class="terminal-tag">
-        <span class="blink"></span>
-        available for collaboration
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects">Projects</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmdOpenBtn" aria-label="Open quick command palette">
+          <i class="ti ti-search" aria-hidden="true"></i>
+          <span class="cmd-label">Quick Jump</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="ti ti-menu-2" aria-hidden="true"></i>
+        </button>
       </div>
-      <h1>Hi, I'm <span class="name">Ayush Pal</span></h1>
-      <p class="hero-subtitle">
-        A web developer who loves building clean, responsive interfaces and
-        full-stack applications — from layout and styling to APIs and deployment.
-      </p>
-      <div class="hero-badges">
-        <span class="badge badge-cyan">HTML / CSS</span>
-        <span class="badge badge-purple">JavaScript</span>
-        <span class="badge badge-green">React</span>
-        <span class="badge badge-amber">Full Stack</span>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#projects">Projects</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#about">Journey</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="mobile-cmd-btn" id="mobileCmdBtn">
+        <i class="ti ti-command" aria-hidden="true"></i> Quick Jump / Search
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Cloud SaaS &amp; Connected Hardware &middot; 2026</span>
+          </div>
+
+          <h1 class="hero-title">
+            Engineering <span class="gradient-text">Full-Stack Apps</span> &amp; <span class="mono-accent">Connected Hardware.</span>
+          </h1>
+
+          <p class="hero-lead">
+            I&rsquo;m <strong>Ayush Pal</strong> &mdash; I design and build complete systems from browser to silicon.
+            From multi-tenant React &amp; Firebase SaaS platforms and Stripe-enabled hospitality suites to custom ESP32 firmware, KiCad PCBs, and 3D-printed enclosures.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              <span>Explore Selected Work</span>
+              <i class="ti ti-arrow-down-right" aria-hidden="true"></i>
+            </a>
+            <button type="button" class="btn btn-secondary" id="heroCopyEmailBtn" data-copy-email>
+              <i class="ti ti-copy" aria-hidden="true"></i>
+              <span>Copy Email</span>
+            </button>
+            <a class="btn btn-icon" href="https://github.com/Royaldeadshot" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+              <i class="ti ti-brand-github" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Key highlights">
+            <div class="metric-item">
+              <span class="metric-value">11</span>
+              <span class="metric-label">Shipped Projects</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">2 Live</span>
+              <span class="metric-label">Cloud SaaS Deployments</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">&lt;15ms</span>
+              <span class="metric-label">Edge Biometric Cache</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Dual-Craft Showcase Deck -->
+        <aside class="hero-deck spotlight-card" aria-label="Featured dual-craft interactive preview">
+          <div class="deck-topbar">
+            <div class="deck-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="deck-tabs" role="tablist" aria-label="Craft switcher">
+              <button type="button" class="deck-tab is-active" role="tab" aria-selected="true" data-deck-mode="cloud">
+                <i class="ti ti-cloud" aria-hidden="true"></i> Cloud SaaS
+              </button>
+              <button type="button" class="deck-tab" role="tab" aria-selected="false" data-deck-mode="hardware">
+                <i class="ti ti-cpu" aria-hidden="true"></i> Edge IoT
+              </button>
+            </div>
+          </div>
+
+          <!-- Cloud Panel -->
+          <div class="deck-panel is-active" data-deck-panel="cloud">
+            <div class="deck-visual">
+              <img src="assets/fitnessbox-hero.jpg" alt="FitnessBox biometric gym management cloud platform visual" />
+              <div class="deck-visual-overlay">
+                <span class="deck-badge badge-emerald">
+                  <span class="dot"></span> Production &middot; Vercel
+                </span>
+                <span class="deck-meta">fitnessbox.vercel.app</span>
+              </div>
+            </div>
+            <div class="deck-body">
+              <div class="deck-heading-row">
+                <div>
+                  <p class="deck-kicker">Featured Software System</p>
+                  <h2 class="deck-title">FitnessBox Cloud SaaS</h2>
+                </div>
+                <button type="button" class="deck-inspect-btn" data-open-project="fitnessbox">
+                  Inspect <i class="ti ti-arrow-up-right" aria-hidden="true"></i>
+                </button>
+              </div>
+              <p class="deck-desc">
+                Multi-tenant gym operations platform with React 19, Firestore real-time isolation, WebBLE/USB ESC-POS thermal receipts, and automated WhatsApp billing.
+              </p>
+              <div class="deck-telemetry">
+                <span><code>React 19</code></span>
+                <span><code>Firebase v12</code></span>
+                <span><code>WebBLE POS</code></span>
+                <span><code>PWA</code></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hardware Panel -->
+          <div class="deck-panel" data-deck-panel="hardware" hidden>
+            <div class="deck-visual">
+              <img src="assets/biometric-render.png" alt="ESP32 Biometric Access Door Lock 3D CAD render" id="deckHwImage" />
+              <div class="deck-visual-overlay">
+                <span class="deck-badge badge-amber">
+                  <span class="dot"></span> ESP32 Firmware v1.3.0
+                </span>
+                <button type="button" class="deck-photo-toggle" id="deckPhotoToggle" title="Toggle 3D render vs real desk build">
+                  <i class="ti ti-camera" aria-hidden="true"></i> Real Build
+                </button>
+              </div>
+            </div>
+            <div class="deck-body">
+              <div class="deck-heading-row">
+                <div>
+                  <p class="deck-kicker">Featured Embedded Build</p>
+                  <h2 class="deck-title">ESP32 Biometric Access Lock</h2>
+                </div>
+                <button type="button" class="deck-inspect-btn" data-open-project="biometric-lock">
+                  Inspect <i class="ti ti-arrow-up-right" aria-hidden="true"></i>
+                </button>
+              </div>
+              <p class="deck-desc">
+                Custom 3D-printed R307S optical fingerprint turnstile node with SK6812 ring feedback, Wi-Fi captive setup portal, OTA updates, and 12V fail-secure solenoid.
+              </p>
+              <div class="deck-telemetry">
+                <span><code>2,291 LOC C++</code></span>
+                <span><code>R307S Sensor</code></span>
+                <span><code>Fusion 360</code></span>
+                <span><code>OTA</code></span>
+              </div>
+            </div>
+          </div>
+        </aside>
       </div>
-      <div class="hero-btns">
-        <a class="btn-primary" href="#projects">
-          <i class="ti ti-folder"></i> View Projects
-        </a>
-        <a class="btn-secondary" href="#contact">
-          <i class="ti ti-mail"></i> Contact Me
-        </a>
+    </section>
+
+    <!-- Projects Showcase -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">01 / Selected Work</span>
+            <h2 class="section-title">Newest Builds &amp; Flagship Systems</h2>
+            <p class="section-subtitle">Click any project to inspect its architecture, engineering highlights, and links.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">
+              All <span class="filter-count">11</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="web">
+              Web &amp; SaaS <span class="filter-count">5</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="healthcare">
+              Healthcare &amp; Hospitality <span class="filter-count">4</span>
+            </button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="iot">
+              IoT &amp; Hardware <span class="filter-count">4</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Flagship Ecosystem Spotlight (2-up) -->
+        <div class="flagship-grid" id="flagshipGrid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+
+        <!-- Ecosystem Divider -->
+        <div class="grid-subhead" id="archiveSubhead">
+          <span>All Shipped Applications &amp; Hardware R&amp;D</span>
+          <span class="subhead-line" aria-hidden="true"></span>
+        </div>
+
+        <!-- Main Project Grid -->
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Populated dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Capabilities Matrix -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">02 / Technical Stack</span>
+            <h2 class="section-title">End-to-End Engineering Capabilities</h2>
+            <p class="section-subtitle">Practical tools used in shipped software products and physical hardware builds.</p>
+          </div>
+        </div>
+
+        <div class="capabilities-grid">
+          <article class="cap-card spotlight-card">
+            <div class="cap-icon cap-cyan"><i class="ti ti-layout-dashboard" aria-hidden="true"></i></div>
+            <h3>Frontend &amp; Design Systems</h3>
+            <p>Component-driven interfaces built for clarity, motion polish, and mobile-first speed.</p>
+            <ul class="cap-tags">
+              <li>React 19</li>
+              <li>TypeScript</li>
+              <li>TanStack Start</li>
+              <li>Tailwind CSS v4</li>
+              <li>Vite 8</li>
+              <li>Framer Motion</li>
+            </ul>
+          </article>
+
+          <article class="cap-card spotlight-card">
+            <div class="cap-icon cap-emerald"><i class="ti ti-server-2" aria-hidden="true"></i></div>
+            <h3>Cloud, Auth &amp; Payments</h3>
+            <p>Multi-tenant databases, serverless checkout flows, real-time sync, and edge hosting.</p>
+            <ul class="cap-tags">
+              <li>Firebase Auth &amp; Phone OTP</li>
+              <li>Cloud Firestore</li>
+              <li>Stripe Checkout API</li>
+              <li>Vercel Serverless</li>
+              <li>Cloudflare Workers</li>
+              <li>WhatsApp / Email Automation</li>
+            </ul>
+          </article>
+
+          <article class="cap-card spotlight-card">
+            <div class="cap-icon cap-amber"><i class="ti ti-cpu" aria-hidden="true"></i></div>
+            <h3>Embedded Firmware &amp; IoT</h3>
+            <p>Microcontroller firmware bridging physical sensors, actuators, and cloud APIs.</p>
+            <ul class="cap-tags">
+              <li>ESP32 (C++ / Arduino)</li>
+              <li>R307S Biometrics</li>
+              <li>PID Control Loops</li>
+              <li>Wi-Fi Captive Portal &amp; OTA</li>
+              <li>WebBLE / ESC-POS Thermal</li>
+              <li>KMK / CircuitPython</li>
+            </ul>
+          </article>
+
+          <article class="cap-card spotlight-card">
+            <div class="cap-icon cap-purple"><i class="ti ti-dimensions" aria-hidden="true"></i></div>
+            <h3>PCB Layout &amp; 3D CAD</h3>
+            <p>From schematic capture and Gerber fabrication to snap-fit 3D-printed enclosures.</p>
+            <ul class="cap-tags">
+              <li>KiCad Schematics</li>
+              <li>Multi-Layer PCB Layout</li>
+              <li>Gerber &amp; BOM Prep</li>
+              <li>Fusion 360 CAD</li>
+              <li>3D Printed Enclosures</li>
+              <li>Power &amp; Relay Electronics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Journey / About -->
+    <section class="section" id="about">
+      <div class="container about-layout">
+        <div class="about-card spotlight-card">
+          <span class="section-eyebrow">03 / Engineering Profile</span>
+          <h2 class="section-title">From KiCad traces to multi-tenant cloud SaaS.</h2>
+          <p class="about-copy">
+            I&rsquo;m a full-stack developer and hardware maker who builds complete, real-world tools rather than isolated demos.
+            Whether that means writing React &amp; TypeScript interfaces, wiring Firebase multi-tenant security rules and Stripe webhooks,
+            or designing a custom 3D-printed biometric door controller that syncs directly with a SaaS dashboard &mdash; I love owning the entire stack.
+          </p>
+          <div class="about-badges">
+            <span><i class="ti ti-bolt" aria-hidden="true"></i> Rapid Prototyping to Production</span>
+            <span><i class="ti ti-shield-lock" aria-hidden="true"></i> Offline-First Resilience</span>
+            <span><i class="ti ti-device-desktop-analytics" aria-hidden="true"></i> Real-Time Admin Portals</span>
+          </div>
+        </div>
+
+        <div class="timeline-card spotlight-card">
+          <h3 class="timeline-heading"><i class="ti ti-git-commit" aria-hidden="true"></i> Build Progression &middot; 2025 &ndash; 2026</h3>
+          <ol class="timeline-list">
+            <li>
+              <span class="tl-date">Dec 2025 &ndash; Jan 2026</span>
+              <h4>Hardware &amp; PCB Foundations</h4>
+              <p>Designed custom KiCad schematics, 3D-printed enclosures in Fusion 360, and KMK firmware for Skyforge Drone and Hackpad Macro Controller.</p>
+            </li>
+            <li>
+              <span class="tl-date">May &ndash; Aug 2026</span>
+              <h4>Healthcare &amp; Hospitality Web Suites</h4>
+              <p>Shipped Sharma Clinic, Aarogya Multispecialty Hospital (Phone OTP), Anagenix Dermatology, and Hotel Vijay Grand with Stripe checkout.</p>
+            </li>
+            <li>
+              <span class="tl-date">Sep &ndash; Dec 2026</span>
+              <h4>Cloud SaaS, Edge IoT &amp; Full-Stack Commerce</h4>
+              <p>Launched FitnessBox Cloud SaaS paired with an ESP32 Biometric Door Lock, PID Line Follower Robot, Room Crafter on Whop, and Saffron &amp; Hearth.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-banner spotlight-card">
+          <div class="contact-copy">
+            <span class="section-eyebrow">04 / Let&rsquo;s Build</span>
+            <h2 class="section-title">Have a web app, SaaS, or hardware project in mind?</h2>
+            <p class="section-subtitle">
+              I&rsquo;m open to freelance client builds, product collaborations, and full-stack or embedded engineering opportunities.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <a class="contact-tile" href="mailto:royaldeadshotgamer@gmail.com">
+              <div class="tile-icon"><i class="ti ti-mail" aria-hidden="true"></i></div>
+              <div class="tile-meta">
+                <span class="tile-label">Direct Email</span>
+                <span class="tile-value">royaldeadshotgamer@gmail.com</span>
+              </div>
+              <i class="ti ti-arrow-up-right tile-arrow" aria-hidden="true"></i>
+            </a>
+
+            <button type="button" class="contact-tile" data-copy-email>
+              <div class="tile-icon"><i class="ti ti-copy" aria-hidden="true"></i></div>
+              <div class="tile-meta">
+                <span class="tile-label">Quick Action</span>
+                <span class="tile-value">Copy Email Address</span>
+              </div>
+              <i class="ti ti-clipboard-check tile-arrow" aria-hidden="true"></i>
+            </button>
+
+            <a class="contact-tile" href="https://github.com/Royaldeadshot" target="_blank" rel="noopener noreferrer">
+              <div class="tile-icon"><i class="ti ti-brand-github" aria-hidden="true"></i></div>
+              <div class="tile-meta">
+                <span class="tile-label">Open Source &amp; Repos</span>
+                <span class="tile-value">github.com/Royaldeadshot</span>
+              </div>
+              <i class="ti ti-arrow-up-right tile-arrow" aria-hidden="true"></i>
+            </a>
+
+            <a class="contact-tile" href="https://youtu.be/H55YamFqnyw" target="_blank" rel="noopener noreferrer">
+              <div class="tile-icon tile-icon-amber"><i class="ti ti-brand-youtube" aria-hidden="true"></i></div>
+              <div class="tile-meta">
+                <span class="tile-label">Hardware Demo</span>
+                <span class="tile-value">Biometric Lock Demo Video</span>
+              </div>
+              <i class="ti ti-arrow-up-right tile-arrow" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Crafted by <strong>Ayush Pal</strong> &middot; 2026</p>
+      <p class="footer-hint">Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anywhere to quick-jump</p>
+    </div>
+  </footer>
+
+  <!-- Project Deep-Dive Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel" tabindex="-1">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project details">
+        <i class="ti ti-x" aria-hidden="true"></i>
+      </button>
+
+      <div class="modal-media" id="modalMedia">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="modal-content">
+        <div class="modal-badges" id="modalBadges"></div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-tagline" id="modalTagline"></p>
+
+        <div class="modal-block">
+          <h3>Overview</h3>
+          <p id="modalSummary"></p>
+        </div>
+
+        <div class="modal-block">
+          <h3>Key Engineering Highlights</h3>
+          <ul class="modal-highlights" id="modalHighlights"></ul>
+        </div>
+
+        <div class="modal-block">
+          <h3>Stack &amp; Hardware</h3>
+          <div class="modal-tags" id="modalTags"></div>
+        </div>
+
+        <div class="modal-actions" id="modalActions"></div>
       </div>
     </div>
   </div>
 
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="section-header">
-      <span class="section-tag">01</span>
-      <h2>About Me</h2>
-      <div class="line"></div>
+  <!-- Command Palette Overlay -->
+  <div class="cmd-backdrop" id="cmdModal" role="dialog" aria-modal="true" aria-label="Quick command palette" hidden>
+    <div class="cmd-panel">
+      <div class="cmd-input-wrap">
+        <i class="ti ti-search" aria-hidden="true"></i>
+        <input type="text" id="cmdInput" placeholder="Search projects, tech stack, or actions..." autocomplete="off" />
+        <button type="button" class="cmd-esc" id="cmdCloseBtn">ESC</button>
+      </div>
+      <div class="cmd-results" id="cmdResults" role="listbox"></div>
     </div>
-    <p class="about-text">
-      I'm a web developer focused on <strong>front-end craft</strong> and
-      <strong>full-stack delivery</strong> — turning ideas into fast, accessible sites and apps.
-      I enjoy working with modern frameworks, thoughtful UI, and reliable backends.
-      Always learning, always shipping.
-    </p>
-  </section>
+  </div>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="section-header">
-      <span class="section-tag">02</span>
-      <h2>Skills</h2>
-      <div class="line"></div>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <i class="ti ti-brand-html5 skill-icon"></i>
-        <div class="skill-name">HTML / CSS</div>
-        <div class="skill-bar-bg"><div class="skill-bar" style="width:85%"></div></div>
-      </div>
-      <div class="skill-card">
-        <i class="ti ti-brand-javascript skill-icon"></i>
-        <div class="skill-name">JavaScript</div>
-        <div class="skill-bar-bg"><div class="skill-bar" style="width:80%"></div></div>
-      </div>
-      <div class="skill-card">
-        <i class="ti ti-brand-react skill-icon"></i>
-        <div class="skill-name">React</div>
-        <div class="skill-bar-bg"><div class="skill-bar" style="width:75%"></div></div>
-      </div>
-      <div class="skill-card">
-        <i class="ti ti-brand-nodejs skill-icon"></i>
-        <div class="skill-name">Node.js</div>
-        <div class="skill-bar-bg"><div class="skill-bar" style="width:65%"></div></div>
-      </div>
-      <div class="skill-card">
-        <i class="ti ti-layout skill-icon"></i>
-        <div class="skill-name">Responsive UI</div>
-        <div class="skill-bar-bg"><div class="skill-bar" style="width:80%"></div></div>
-      </div>
-      <div class="skill-card">
-        <i class="ti ti-git-branch skill-icon"></i>
-        <div class="skill-name">Git &amp; Deployment</div>
-        <div class="skill-bar-bg"><div class="skill-bar" style="width:70%"></div></div>
-      </div>
-    </div>
-  </section>
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-header">
-      <span class="section-tag">03</span>
-      <h2>Projects</h2>
-      <div class="line"></div>
-    </div>
-    <div class="projects-grid">
-
-      <div class="project-card">
-        <div class="project-header">
-          <div class="project-icon" style="overflow: hidden; display: flex; align-items: center; justify-content: center;">
-            <img src="hotel_logo.png" alt="Hotel Vijay Grand Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 6px;" />
-          </div>
-          <span class="project-status status-done">done</span>
-        </div>
-        <div class="project-title">Hotel Vijay Grand Website & Staff Panel</div>
-        <div class="project-desc">A complete digital management system for Hotel Vijay Grand. Built with a fluid, mobile-first guest booking portal featuring interactive room carousels, coupled with a real-time administrative staff dashboard powered by Firebase for instant operational synchronization and status updates.</div>
-        <div class="project-tags">
-          <span class="project-tag">React</span>
-          <span class="project-tag">Firebase</span>
-          <span class="project-tag">Vite</span>
-          <span class="project-tag">React Router</span>
-        </div>
-        <a class="project-link" href="https://github.com/Royaldeadshot/hotel-management-software" target="_blank">
-          <i class="ti ti-brand-github" style="font-size:14px"></i> View on GitHub
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <div class="project-icon"><i class="ti ti-stethoscope"></i></div>
-          <span class="project-status status-done">done</span>
-        </div>
-        <div class="project-title">Sharma Clinic Website & Admin Portal</div>
-        <div class="project-desc">A modern healthcare scheduling platform and administration portal built for Dr. Priya Sharma. Features a patient booking system with automated calendar validation, paired with a real-time admin dashboard. Integrates Firebase Auth and Firestore with a hybrid storage driver that falls back to LocalStorage for full offline previews.</div>
-        <div class="project-tags">
-          <span class="project-tag">HTML5</span>
-          <span class="project-tag">CSS3</span>
-          <span class="project-tag">JavaScript</span>
-          <span class="project-tag">Firebase</span>
-        </div>
-        <a class="project-link" href="https://github.com/Royaldeadshot/clinic-website" target="_blank">
-          <i class="ti ti-brand-github" style="font-size:14px"></i> View on GitHub
-        </a>
-      </div>
-
-      <div class="project-card">
-        <div class="project-header">
-          <div class="project-icon"><i class="ti ti-server"></i></div>
-          <span class="project-status status-done">done</span>
-        </div>
-        <div class="project-title">Project Three</div>
-        <div class="project-desc">A full-stack project with a backend and database. Explain auth, data flow, or deployment.</div>
-        <div class="project-tags">
-          <span class="project-tag">Node.js</span>
-          <span class="project-tag">REST</span>
-        </div>
-        <a class="project-link" href="#">
-          <i class="ti ti-brand-github" style="font-size:14px"></i> View on GitHub
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="section-header">
-      <span class="section-tag">04</span>
-      <h2>Contact</h2>
-      <div class="line"></div>
-    </div>
-    <div class="contact-row">
-      <a class="contact-card" href="mailto:royaldeadshotgamer@gmail.com">
-        <i class="ti ti-mail"></i> royaldeadshotgamer@gmail.com
-      </a>
-      <a class="contact-card" href="https://github.com/Royaldeadshot" target="_blank">
-        <i class="ti ti-brand-github"></i> github.com/Royaldeadshot
-      </a>
-      <a class="contact-card" href="https://linkedin.com/in/yourname" target="_blank">
-        <i class="ti ti-brand-linkedin"></i> LinkedIn
-      </a>
-    </div>
-  </section>
-
-  <footer>
-    built with <span>&#x2665;</span> &amp; code &nbsp;·&nbsp; Ayush Pal &nbsp;·&nbsp; 2026
-  </footer>
-
+  <script defer src="app.js"></script>
 </body>
 </html>
